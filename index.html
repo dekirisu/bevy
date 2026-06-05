@@ -221,6 +221,36 @@
     box-shadow: 0 0 20px rgba(78, 184, 231, 0.08);
   }
 
+  .card input[type="checkbox"] {
+    display: none;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    display: block;
+    position: relative;
+  }
+
+  .card .expand-hint::before {
+    content: '▸ ';
+    display: inline-block;
+    transition: transform 0.2s;
+  }
+
+  .card input[type="checkbox"]:checked ~ .card-body {
+    display: block;
+    animation: slideDown 0.2s ease-out;
+  }
+
+  .card input[type="checkbox"]:checked ~ .card-body .expand-hint::before {
+    content: '▾ ';
+  }
+
   .card-header {
     display: flex;
     justify-content: space-between;
@@ -478,6 +508,87 @@
   <div class="stat"><div class="value">19</div><div class="label">Releases</div></div>
   <div class="stat"><div class="value">6</div><div class="label">Bevy Jams</div></div>
 </div>
+
+<!-- ERA 1: Birth -->
+<section class="era" data-era="1">
+  <div class="era-title"><span class="dot" style="background:var(--era1)"></span>Act I: The Birth</div>
+  <div class="era-subtitle">August 2020 — Early days. One person, one idea. "This is a prototype."</div>
+  <div class="timeline">
+    <div class="timeline-item visible" data-tags="major,ecs,render,ecosystem">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🚀 Bevy 0.1 — The First Release</span>
+          <span class="card-date">Aug 10, 2020</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-ecs">ECS</span>
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-ecosystem">Ecosystem</span>
+          <p>Bevy's debut. Carter Anderson released a data-driven game engine built in Rust with:</p>
+          <ul>
+            <li>Custom ECS with parallel queries and change detection</li>
+            <li>Render Graph for multi-threaded pipelines</li>
+            <li>2D sprites, 3D rendering, GLTF loading</li>
+            <li>Asset system, scenes, hot reloading</li>
+            <li>Bevy UI (flexbox-based)</li>
+            <li>Productive compile times (~0.8–3s iterative)</li>
+          </ul>
+          <div class="big-stat"><span class="num">2,200</span> GitHub stars in 1 week</div>
+          <div class="big-stat"><span class="num">#3</span> most popular /r/rust post of all time</div>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="major,render,ecosystem">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🌐 Web &amp; Mobile — Platform Expansion</span>
+          <span class="card-date">Sep–Nov 2020</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-ecosystem">Ecosystem</span>
+          <p>Rapid platform expansion in the first few months:</p>
+          <ul>
+            <li><strong>v0.2</strong> (Sep): Async task system, initial Web support, parallel queries</li>
+            <li><strong>v0.3</strong> (Nov): Android &amp; iOS support, WASM asset loading, touch input</li>
+            <li><strong>v0.4</strong> (Dec): WebGL2, live shader reloading, Apple Silicon, dynamic linking for faster compiles</li>
+          </ul>
+          <p>From "Windows, Mac, Linux" to "also Web and mobile" in 4 months.</p>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="breaking,ecs">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">💥 The First Big Migration: v0.4 → v0.5</span>
+          <span class="card-date">Apr 2021</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-breaking">Breaking Change</span>
+          <span class="tag tag-ecs">ECS V2</span>
+          <p>This was <span class="highlight">the</span> breaking change. ECS V2 was a complete from-scratch rewrite:</p>
+          <div class="code">
+// 0.4
+app.add_system(movement.system())
+app.add_startup_systems(setup.system())
+
+// 0.5
+app.add_systems(Update, movement)
+app.add_systems(Startup, setup)
+          </div>
+          <p>Plus: Commands API rework, new system executor, system
+labels, explicit ordering, system sets, reliable change detection, and
+the most ergonomic ECS in existence.</p>
+        </div>
+      </label>
+    </div>
+  </div>
+</section>
 
 <!-- Footer -->
 <div class="footer">
