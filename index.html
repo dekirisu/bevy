@@ -200,13 +200,6 @@
     z-index: 1;
   }
 
-  .timeline-item.major::before {
-    width: 14px;
-    height: 14px;
-    left: -42px;
-    top: 27px;
-  }
-
   .card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -583,6 +576,98 @@ app.add_systems(Startup, setup)
           <p>Plus: Commands API rework, new system executor, system
 labels, explicit ordering, system sets, reliable change detection, and
 the most ergonomic ECS in existence.</p>
+        </div>
+      </label>
+    </div>
+  </div>
+</section>
+
+<!-- ERA 2: Foundation -->
+<section class="era" data-era="2">
+  <div class="era-title"><span class="dot" style="background:var(--era2)"></span>Act II: Foundation &amp; The New Renderer</div>
+  <div class="era-subtitle">2021–2022. The engine gets serious. Old renderer scrapped. Community scales.</div>
+  <div class="timeline">
+    <div class="timeline-item major visible" data-tags="major,render">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🎨 Bevy 0.6 — Brand New Renderer</span>
+          <span class="card-date">Jan 2022</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-breaking">Breaking</span>
+          <p>The old renderer was <span class="highlight">scrapped entirely</span> and rebuilt from scratch. This was the most ambitious rewrite in Bevy's history:</p>
+          <ul>
+            <li>Clustered forward rendering</li>
+            <li>Directional + point light shadows</li>
+            <li>Frustum culling, sprite batching</li>
+            <li>High-level Material system</li>
+            <li>Shader imports &amp; preprocessing</li>
+            <li>WGSL support</li>
+            <li>Camera-driven rendering</li>
+          </ul>
+          <p>The release took 4 months (held back for quality). This lesson led to the <strong>train release model</strong> — ~3 month cycles, no feature gating.</p>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="ecosystem">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🎮 First Bevy Jam &amp; First Steam Game</span>
+          <span class="card-date">Feb – Jun 2022</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-ecosystem">Ecosystem</span>
+          <ul>
+            <li><strong>Feb</strong> — Bevy Jam #1 (431 participants, 74 games) &amp; Molecoole on Steam</li>
+            <li><strong>Jun 18</strong> — Noumenal published to the Apple App Store</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="organization">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">👥 Maintainer Role Created</span>
+          <span class="card-date">Apr 2022</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-organization">Organization</span>
+          <p>Bevy's first formal delegation of power:</p>
+          <ul>
+            <li><strong>@alice-i-cecile</strong> — Documentation, project management</li>
+            <li><strong>@mockersf</strong> — CI, web platform, polyglot engineering</li>
+            <li><strong>@superdump</strong> — Rendering ring leader</li>
+          </ul>
+          <p>Transition from "benevolent dictator" to "delegated authority."</p>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="render,ecs">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🎬 Skeletal Animation + Unlimited Point Lights</span>
+          <span class="card-date">Apr 2022</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-ecs">ECS</span>
+          <p><strong>v0.7</strong> brought massive 3D capabilities:</p>
+          <ul>
+            <li>Skeletal animation &amp; GLTF animation importing</li>
+            <li>Unlimited point lights</li>
+            <li>Compressed textures (KTX2/DDS/basis)</li>
+            <li>Compute shaders &amp; pipeline specialization</li>
+            <li>Render to texture</li>
+          </ul>
+          <p>This was the version that made serious 3D games possible in Bevy.</p>
         </div>
       </label>
     </div>
