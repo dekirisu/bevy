@@ -674,6 +674,128 @@ the most ergonomic ECS in existence.</p>
   </div>
 </section>
 
+<!-- ERA 3: Maturation -->
+<section class="era" data-era="3">
+  <div class="era-title"><span class="dot" style="background:var(--era3)"></span>Act III: Maturation &amp; The Foundation</div>
+  <div class="era-subtitle">2022–2024. The APIs stabilize. A legal entity is born. Bevy grows up.</div>
+  <div class="timeline">
+    <div class="timeline-item visible" data-tags="render,ecs">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🏗️ Camera-Driven Rendering + Material System</span>
+          <span class="card-date">Jul 2022</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-ecs">ECS</span>
+          <p><strong>v0.8</strong> — The material system gets a major overhaul:</p>
+          <ul>
+            <li>New Material system with simpler custom shaders</li>
+            <li>Camera-driven rendering (split screen, portals, render-to-texture)</li>
+            <li>Spotlights, visibility inheritance</li>
+            <li>Shader modularization (importable built-in shaders)</li>
+            <li>Scene bundles</li>
+            <li>Scripting/modding via untyped ECS APIs</li>
+            <li>Taffy layout (replacing Stretch)</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="major,ecs">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">📋 ECS Schedule V3 — Stageless ECS</span>
+          <span class="card-date">Mar 2023</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-ecs">ECS</span>
+          <span class="tag tag-breaking">Breaking</span>
+          <p><strong>v0.10</strong> — The scheduling system gets a massive rework:</p>
+          <ul>
+            <li>Arbitrary sync points without creating new stages</li>
+            <li>Configurable system sets</li>
+            <li>Multiple systems per add_systems call</li>
+            <li>Nested system tuples and chaining</li>
+            <li>Parallel pipelined rendering enabled</li>
+          </ul>
+          <div class="big-stat"><span class="num">20,000</span> GitHub stars</div>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="major,render">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🌅 HDR, Shadows, SSAO, WebGPU</span>
+          <span class="card-date">Jul 2023</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-ecs">ECS</span>
+          <p><strong>v0.11</strong> — A landmark renderer update:</p>
+          <ul>
+            <li>SSAO, TAA, RCAS (anti-aliasing suite)</li>
+            <li>WebGPU support</li>
+            <li>Morph targets, parallax mapping</li>
+            <li>Schedule-First ECS APIs (unified system registration)</li>
+            <li>Immediate mode gizmo rendering</li>
+          </ul>
+          <p>Bevy reaches ~25K stars. (The "2nd most popular game engine on GitHub" milestone was hit in Nov 2022, during the v0.9 release.)</p>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item major visible" data-tags="organization">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🏛️ The Bevy Foundation Is Born</span>
+          <span class="card-date">Mar 11, 2024</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-organization">Organization</span>
+          <p>A 501(c)(3) nonprofit incorporated in Washington State:</p>
+          <ul>
+            <li>Board of Directors (all active Maintainers)</li>
+            <li>Transparent bylaws, meeting minutes, budget</li>
+            <li>Centralized funding (no more "popularity contest" donations)</li>
+            <li>Alice Cecile brought on as full-time Staff Engineer</li>
+          </ul>
+          <p><em>"Bevy needs a structure that lets us work together: a legal entity that embodies our goals and principles."</em> — @cart</p>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="render,ecosystem">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">📊 Deferred Rendering + Asset V2</span>
+          <span class="card-date">Nov 2023</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-ecosystem">Ecosystem</span>
+          <p><strong>v0.12</strong> — Renderer maturity milestone:</p>
+          <ul>
+            <li>Deferred rendering pipeline</li>
+            <li>Bevy Asset V2 (preprocessing, import config)</li>
+            <li>PCF shadow filtering</li>
+            <li>Material extensions, shader imports</li>
+            <li>Automatic batching &amp; instancing</li>
+            <li>One-shot systems</li>
+          </ul>
+          <div class="big-stat"><span class="num">1M</span> downloads on crates.io</div>
+        </div>
+      </label>
+    </div>
+  </div>
+</section>
+
 <!-- Footer -->
 <div class="footer">
   <p>Source: release notes, migration guides, anniversary retrospectives, and community docs</p>
