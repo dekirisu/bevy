@@ -796,6 +796,102 @@ the most ergonomic ECS in existence.</p>
   </div>
 </section>
 
+<!-- ERA 4: Golden Age -->
+<section class="era" data-era="4">
+  <div class="era-title"><span class="dot" style="background:var(--era4)"></span>Act IV: The Golden Age of Rendering</div>
+  <div class="era-subtitle">2024–2025. Renderer features cascade. Real games ship. Bevy goes mainstream.</div>
+  <div class="timeline">
+    <div class="timeline-item visible" data-tags="render">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🌟 Lightmaps, GI, Reflection Probes</span>
+          <span class="card-date">Feb 2024</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <p><strong>v0.13</strong> — A visual fidelity leap:</p>
+          <ul>
+            <li>Lightmaps &amp; irradiance volumes / voxel GI</li>
+            <li>Reflection probes</li>
+            <li>Primitive shapes, dynamic queries</li>
+            <li>Animation interpolation modes</li>
+            <li>Camera exposure, 2D slicing/tiling</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item major visible" data-tags="major,render,ecs">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🏔️ Virtual Geometry + DoF + Motion Blur</span>
+          <span class="card-date">Jul 2024</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <span class="tag tag-ecs">ECS</span>
+          <span class="tag tag-breaking">Breaking</span>
+          <p><strong>v0.14</strong> — Features that put Bevy in the same conversation as Unreal:</p>
+          <ul>
+            <li><strong>Virtual Geometry</strong> (experimental) — Unreal-level scalability</li>
+            <li>Sharp screen space reflections</li>
+            <li>Depth of field, per-object motion blur</li>
+            <li>Volumetric fog &amp; lighting</li>
+            <li>Filmic color grading, auto exposure</li>
+            <li>PBR anisotropy</li>
+            <li>ECS Hooks &amp; Observers</li>
+            <li>Computed states &amp; sub-states</li>
+          </ul>
+          <div class="big-stat"><span class="num">30,000</span> GitHub stars</div>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="ecosystem">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🎮 Tiny Glade — The Proof</span>
+          <span class="card-date">2024</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-ecosystem">Ecosystem</span>
+          <p><strong>Tiny Glade</strong> — A cozy diorama builder that:</p>
+          <ul>
+            <li>Used Bevy ECS and Bevy App</li>
+            <li>Built a <span class="highlight">custom renderer</span> on top of core Bevy libraries</li>
+            <li>Hit <strong>over a million wishlists</strong> on Steam</li>
+            <li>Proved Bevy can ship AAA-quality visual experiences</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="render">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">⚡ GPU-Driven Rendering</span>
+          <span class="card-date">Apr 2025</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <p><strong>v0.16</strong> — Performance game-changer:</p>
+          <ul>
+            <li>GPU-driven rendering (3x+ improvement in dense scenes)</li>
+            <li>Procedural atmospheric scattering</li>
+            <li>Decals, occlusion culling</li>
+            <li>ECS Relationships (optimized entity links)</li>
+            <li>no_std support</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+  </div>
+</section>
+
 <!-- Footer -->
 <div class="footer">
   <p>Source: release notes, migration guides, anniversary retrospectives, and community docs</p>
