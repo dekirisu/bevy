@@ -892,6 +892,105 @@ the most ergonomic ECS in existence.</p>
   </div>
 </section>
 
+<!-- ERA 5: Next Gen -->
+<section class="era" data-era="5">
+  <div class="era-title"><span class="dot" style="background:var(--era5)"></span>Act V: The Next Generation</div>
+  <div class="era-subtitle">2025–present. Unifying the data model. Hot reloading. The editor is coming.</div>
+  <div class="timeline">
+    <div class="timeline-item major visible" data-tags="major,ecs,ui">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🧩 BSN — Bevy Scene / UI System</span>
+          <span class="card-date">2025</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-ecs">ECS</span>
+          <span class="tag tag-ui">UI</span>
+          <p>The next-gen scene and UI system. Define scenes in code <em>and</em> in asset files using the same format:</p>
+          <div class="code">
+fn todo_list() -&gt; impl Scene {
+  bsn! {
+    Node {
+      flex_direction: FlexDirection::Column,
+      row_gap: px(8.0),
+    } [
+        :todo_item("Item 1"),
+        :todo_item("Item 2"),
+    ]
+  }
+}
+          </div>
+          <ul>
+            <li>Ergonomic, Rust-ey macro syntax</li>
+            <li>Code-driven and asset-driven scenes cross-compatible</li>
+            <li>Inheritance via "patch" layers</li>
+            <li>Reactive layers being built on top</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="ecosystem">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🔥 Hot Reloading + Bevy CLI</span>
+          <span class="card-date">2025</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-ecosystem">Ecosystem</span>
+          <ul>
+            <li><strong>Hot patching</strong> — Reload ECS systems without restart (via Dioxus's subsecond)</li>
+            <li><strong>Bevy CLI</strong> — <code>bevy new</code>, <code>bevy lint</code>, <code>bevy build web</code></li>
+            <li><strong>Avian Physics</strong> — Mature Bevy-native physics engine</li>
+            <li><strong>Firewheel</strong> — Full audio graph with buses and effects</li>
+            <li><strong>WESL</strong> — Standardized WGSL extensions for Rust</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="ui">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🎨 Bevy Feathers — Standard Widgets</span>
+          <span class="card-date">2025</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-ui">UI</span>
+          <p>Official Bevy UI widgets, built for the upcoming Bevy Editor:</p>
+          <ul>
+            <li>Buttons, checkboxes, sliders, scrollbars</li>
+            <li>Implements the Bevy Editor design spec</li>
+            <li>Expanding to cover the full standard widget set</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item visible" data-tags="render">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">☀️ Solari — Real-Time Ray Tracing</span>
+          <span class="card-date">2025</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-render">Renderer</span>
+          <p>Bevy's official high-end RT lighting solution:</p>
+          <ul>
+            <li>ReSTIR, radiance cache, BLAS compaction</li>
+            <li>DLSS integration</li>
+            <li>Experimental form landing in v0.17</li>
+          </ul>
+        </div>
+      </label>
+    </div>
+  </div>
+</section>
+
 <!-- Footer -->
 <div class="footer">
   <p>Source: release notes, migration guides, anniversary retrospectives, and community docs</p>
