@@ -88,6 +88,37 @@
     z-index: 1;
   }
 
+  .hero-age {
+    margin-top: 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(135deg, var(--era1), var(--era5));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-age-rust {
+    margin-top: 0.15rem;
+    color: var(--text-dim);
+    font-size: 0.75rem;
+    font-weight: 600;
+    opacity: 0.5;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-age-crabs {
+    margin-top: 0.15rem;
+    color: var(--text-dim);
+    font-size: 0.55rem;
+    opacity: 0.15;
+    position: relative;
+    z-index: 1;
+  }
+
   @keyframes bounce {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(8px); }
@@ -465,6 +496,7 @@
   .footer {
     text-align: center;
     padding: 3rem 2rem;
+    margin-top: 4rem;
     color: var(--text-dim);
     font-size: 0.85rem;
     border-top: 1px solid var(--border);
@@ -493,8 +525,11 @@
 <!-- Hero -->
 <section class="hero">
   <h1>Bevy Through Time</h1>
-  <p class="subtitle">A visual history of Bevy Engine — from a solo side project in 2020 to a community-governed, Foundation-backed game engine with 40,900+ GitHub stars and 2.75 million downloads.</p>
+  <p class="subtitle">A visual history of Bevy Engine — from a solo side project in 2020 to a community-governed, Foundation-backed game engine with 40,900+ GitHub stars.</p>
   <span class="scroll-hint">↓ Scroll to explore ↓</span>
+  <p class="hero-age" id="hero-age"></p>
+  <p class="hero-age-rust" id="hero-age-rust"></p>
+  <p class="hero-age-crabs">Crabs are there since 200+ million years.</p>
 </section>
 
 <!-- Stats Bar -->
@@ -754,27 +789,6 @@ the most ergonomic ECS in existence.</p>
       </label>
     </div>
 
-    <div class="timeline-item major visible" data-tags="organization">
-      <label class="card">
-        <input type="checkbox">
-        <div class="card-header">
-          <span class="card-title">🏛️ The Bevy Foundation Is Born</span>
-          <span class="card-date">Mar 11, 2024</span>
-        </div>
-        <div class="card-body">
-          <span class="tag tag-organization">Organization</span>
-          <p>A 501(c)(3) nonprofit incorporated in Washington State:</p>
-          <ul>
-            <li>Board of Directors (all active Maintainers)</li>
-            <li>Transparent bylaws, meeting minutes, budget</li>
-            <li>Centralized funding (no more "popularity contest" donations)</li>
-            <li>Alice Cecile brought on as full-time Staff Engineer</li>
-          </ul>
-          <p><em>"Bevy needs a structure that lets us work together: a legal entity that embodies our goals and principles."</em> — @cart</p>
-        </div>
-      </label>
-    </div>
-
     <div class="timeline-item visible" data-tags="render,ecosystem">
       <label class="card">
         <input type="checkbox">
@@ -795,6 +809,27 @@ the most ergonomic ECS in existence.</p>
             <li>One-shot systems</li>
           </ul>
           <div class="big-stat"><span class="num">1M</span> downloads on crates.io</div>
+        </div>
+      </label>
+    </div>
+
+    <div class="timeline-item major visible" data-tags="organization">
+      <label class="card">
+        <input type="checkbox">
+        <div class="card-header">
+          <span class="card-title">🏛️ The Bevy Foundation Is Born</span>
+          <span class="card-date">Mar 11, 2024</span>
+        </div>
+        <div class="card-body">
+          <span class="tag tag-organization">Organization</span>
+          <p>A 501(c)(3) nonprofit incorporated in Washington State:</p>
+          <ul>
+            <li>Board of Directors (all active Maintainers)</li>
+            <li>Transparent bylaws, meeting minutes, budget</li>
+            <li>Centralized funding (no more "popularity contest" donations)</li>
+            <li>Alice Cecile brought on as full-time Staff Engineer</li>
+          </ul>
+          <p><em>"Bevy needs a structure that lets us work together: a legal entity that embodies our goals and principles."</em> — @cart</p>
         </div>
       </label>
     </div>
@@ -859,7 +894,7 @@ the most ergonomic ECS in existence.</p>
         <input type="checkbox">
         <div class="card-header">
           <span class="card-title">🎮 Tiny Glade — The Proof</span>
-          <span class="card-date">2024</span>
+          <span class="card-date">Sep 23, 2024</span>
         </div>
         <div class="card-body">
           <span class="tag tag-ecosystem">Ecosystem</span>
@@ -1057,4 +1092,19 @@ the most ergonomic ECS in existence.</p>
 </div>
 
 </body>
+<script>
+  const bevyRelease = new Date('2020-08-10T00:00:00');
+  const rustRelease = new Date('2015-05-15T00:00:00');
+  const now = new Date();
+
+  function ageSince(date) {
+    const totalDays = Math.floor((now - date) / 86400000);
+    const years = Math.floor(totalDays / 365.25);
+    const days = Math.floor(totalDays - (years * 365.25));
+    return years + ' years, ' + days + ' days old.';
+  }
+
+  document.getElementById('hero-age').textContent = 'Bevy is ' + ageSince(bevyRelease);
+  document.getElementById('hero-age-rust').textContent = 'Stable Rust is ' + ageSince(rustRelease);
+</script>
 </html>
