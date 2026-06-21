@@ -243,15 +243,6 @@
     z-index: 1;
   }
 
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.25rem;
-    cursor: pointer;
-    transition: border-color 0.2s, box-shadow 0.2s;
-  }
-
   .card:hover {
     border-color: var(--accent);
     box-shadow: 0 0 20px rgba(78, 184, 231, 0.08);
@@ -272,19 +263,9 @@
     position: relative;
   }
 
-  .card .expand-hint::before {
-    content: '▸ ';
-    display: inline-block;
-    transition: transform 0.2s;
-  }
-
   .card input[type="checkbox"]:checked ~ .card-body {
     display: block;
     animation: slideDown 0.2s ease-out;
-  }
-
-  .card input[type="checkbox"]:checked ~ .card-body .expand-hint::before {
-    content: '▾ ';
   }
 
   .card-header {
@@ -315,11 +296,6 @@
     color: var(--text-dim);
     font-size: 0.9rem;
     display: none;
-  }
-
-  .card.expanded .card-body {
-    display: block;
-    animation: slideDown 0.2s ease-out;
   }
 
   @keyframes slideDown {
@@ -397,15 +373,6 @@
     font-weight: 700;
     color: var(--accent);
   }
-
-  .expand-hint {
-    font-size: 0.75rem;
-    color: var(--text-dim);
-    opacity: 0.5;
-    margin-top: 0.5rem;
-  }
-
-  .card.expanded .expand-hint { display: none; }
 
   /* Stats comparison */
   .comparison {
@@ -825,7 +792,8 @@ the most ergonomic ECS in existence.</p>
             <li>Schedule-First ECS APIs (unified system registration)</li>
             <li>Immediate mode gizmo rendering</li>
           </ul>
-          <p>Bevy reaches ~25K stars. (The "2nd most popular game engine on GitHub" milestone was hit in Nov 2022, during the v0.9 release.)</p>
+          <div class="big-stat"><span class="num">25,000</span> GitHub stars</div>
+          <div class="big-stat"><span class="num">#2</span> most popular game engine on GitHub</div>
         </div>
       </label>
     </div>
@@ -978,7 +946,7 @@ the most ergonomic ECS in existence.</p>
 <section class="era" data-era="5">
   <div class="era-title"><span class="dot" style="background:var(--era5)"></span>Act V: The Next Generation</div>
   <div class="era-subtitle">2025–present. Unifying the data model. Hot reloading. The editor is coming.</div>
-  <div class="era-quote">"The editor is actually coming. I think."</div>
+  <div class="era-quote">"The editor is finally coming. I think."</div>
   <div class="timeline">
     <div class="timeline-item major visible" data-tags="major,ecs,ui">
       <label class="card">
