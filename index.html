@@ -183,6 +183,17 @@
   .era-subtitle {
     color: var(--text-dim);
     font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .era-quote {
+    font-size: 1.3rem;
+    font-weight: 700;
+    font-style: italic;
+    background: linear-gradient(135deg, var(--era1), var(--era2), var(--era5));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     margin-bottom: 2rem;
   }
 
@@ -573,7 +584,8 @@
 <!-- ERA 1: Birth -->
 <section class="era" data-era="1">
   <div class="era-title"><span class="dot" style="background:var(--era1)"></span>Act I: The Birth</div>
-  <div class="era-subtitle">August 2020 — Early days. One person, one idea. "This is a prototype."</div>
+  <div class="era-subtitle">August 2020 — Early days. One person, one idea.</div>
+  <div class="era-quote">"Holy shit, it actually works."</div>
   <div class="timeline">
     <div class="timeline-item visible" data-tags="major,ecs,render,ecosystem">
       <label class="card">
@@ -653,6 +665,7 @@ the most ergonomic ECS in existence.</p>
 <section class="era" data-era="2">
   <div class="era-title"><span class="dot" style="background:var(--era2)"></span>Act II: Foundation &amp; The New Renderer</div>
   <div class="era-subtitle">2021–2022. The engine gets serious. Old renderer scrapped. Community scales.</div>
+  <div class="era-quote">"It's not a toy anymore."</div>
   <div class="timeline">
     <div class="timeline-item major visible" data-tags="major,render">
       <label class="card">
@@ -745,6 +758,7 @@ the most ergonomic ECS in existence.</p>
 <section class="era" data-era="3">
   <div class="era-title"><span class="dot" style="background:var(--era3)"></span>Act III: Maturation &amp; The Foundation</div>
   <div class="era-subtitle">2022–2024. The APIs stabilize. A legal entity is born. Bevy grows up.</div>
+  <div class="era-quote">"Damn, there's a Foundation now."</div>
   <div class="timeline">
     <div class="timeline-item visible" data-tags="render,ecs">
       <label class="card">
@@ -867,6 +881,7 @@ the most ergonomic ECS in existence.</p>
 <section class="era" data-era="4">
   <div class="era-title"><span class="dot" style="background:var(--era4)"></span>Act IV: The Golden Age of Rendering</div>
   <div class="era-subtitle">2024–2025. Renderer features cascade. Real games ship. Bevy goes mainstream.</div>
+  <div class="era-quote">"The visuals are actually insane."</div>
   <div class="timeline">
     <div class="timeline-item visible" data-tags="render">
       <label class="card">
@@ -963,6 +978,7 @@ the most ergonomic ECS in existence.</p>
 <section class="era" data-era="5">
   <div class="era-title"><span class="dot" style="background:var(--era5)"></span>Act V: The Next Generation</div>
   <div class="era-subtitle">2025–present. Unifying the data model. Hot reloading. The editor is coming.</div>
+  <div class="era-quote">"The editor is actually coming. I think."</div>
   <div class="timeline">
     <div class="timeline-item major visible" data-tags="major,ecs,ui">
       <label class="card">
@@ -1116,6 +1132,7 @@ the most ergonomic ECS in existence.</p>
 <section class="era" data-era="6">
   <div class="era-title"><span class="dot" style="background:var(--accent)"></span>Act VI: You</div>
   <div class="era-subtitle">The next chapter starts now. No matter your experience level, there's a way to help Bevy thrive.</div>
+  <div class="era-quote">"What about you?"</div>
   <div class="comparison">
     <div class="comparison-card">
       <div class="version">Use It</div>
