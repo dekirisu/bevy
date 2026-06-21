@@ -425,6 +425,33 @@
     margin-bottom: 0.5rem;
   }
 
+  .comparison-card .help-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+  }
+
+  .comparison-card .help-list li {
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    padding: 0.2rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .comparison-card .help-list li:last-child {
+    border-bottom: none;
+  }
+
+  .comparison-card .help-list li a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .comparison-card .help-list li a:hover {
+    text-decoration: underline;
+  }
+
   .mini-bars {
     display: flex;
     flex-direction: column;
@@ -1082,6 +1109,46 @@ the most ergonomic ECS in existence.</p>
     <div class="project-card"><div class="project-name">Molecoole</div><div class="project-desc">First Bevy game — released on Steam (2022)</div></div>
     <div class="project-card"><div class="project-name">Exofactory</div><div class="project-desc">Factory builder — Q4 2025 release</div></div>
     <div class="project-card"><div class="project-name">Sunny Shores</div><div class="project-desc">Open world block-building — Early Access</div></div>
+  </div>
+</section>
+
+<!-- You? -->
+<section class="era" data-era="6">
+  <div class="era-title"><span class="dot" style="background:var(--accent)"></span>Act VI: You</div>
+  <div class="era-subtitle">The next chapter starts now. No matter your experience level, there's a way to help Bevy thrive.</div>
+  <div class="comparison">
+    <div class="comparison-card">
+      <div class="version">Use It</div>
+      <ul class="help-list">
+        <li><a href="https://bevy.org/learn/">Make games</a></li>
+        <li><a href="https://bevy.org/learn/contribute/helping-out/reporting-issues">Report bugs</a></li>
+        <li><a href="https://bevy.org/community/">Share it</a></li>
+      </ul>
+    </div>
+    <div class="comparison-card">
+      <div class="version">Review</div>
+      <ul class="help-list">
+        <li><a href="https://bevy.org/learn/contribute/helping-out/reviewing-pull-requests">Review pull requests</a></li>
+        <li><a href="https://docs.rs/bevy/latest/bevy/">Check docs for clarity</a></li>
+        <li>Spot missing tests</li>
+      </ul>
+    </div>
+    <div class="comparison-card">
+      <div class="version">Contribute</div>
+      <ul class="help-list">
+        <li><a href="https://bevy.org/learn/contribute/helping-out/opening-pull-requests">Submit code &amp; docs</a></li>
+        <li>Build plugins</li>
+        <li><a href="https://bevy.org/learn/contribute/project-information/working-groups/">Join a working group</a></li>
+      </ul>
+    </div>
+    <div class="comparison-card">
+      <div class="version">Teach</div>
+      <ul class="help-list">
+        <li>Answer questions</li>
+        <li>Write tutorials</li>
+        <li>Stream &amp; blog</li>
+      </ul>
+    </div>
   </div>
 </section>
 
